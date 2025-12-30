@@ -76,27 +76,27 @@ Built a sophisticated statistical model using **PyMC** with:
 
 ---
 
-## Technical Skills Demonstrated
+## Technical Skills 
 
 ### Statistical & Analytical
-- ✅ **Experimental Design:** Randomized block design, factorial experiments, confounding control
-- ✅ **Bayesian Inference:** Hierarchical modeling, prior elicitation, posterior inference
-- ✅ **MCMC Methods:** Sampling diagnostics, convergence assessment, effective sample size
-- ✅ **Hypothesis Testing:** Posterior probabilities, credible intervals, effect size estimation
-- ✅ **Model Validation:** Trace plots, R-hat statistics, posterior predictive checks
+- **Experimental Design:** Randomized block design, factorial experiments, confounding control
+- **Bayesian Inference:** Hierarchical modeling, prior elicitation, posterior inference
+- **MCMC Methods:** Sampling diagnostics, convergence assessment, effective sample size
+- **Hypothesis Testing:** Posterior probabilities, credible intervals, effect size estimation
+- **Model Validation:** Trace plots, R-hat statistics, posterior predictive checks
 
 ### Programming & Tools
-- ✅ **Python:** NumPy, Pandas, SciPy for data manipulation and analysis
-- ✅ **PyMC:** Advanced probabilistic programming and Bayesian modeling
-- ✅ **ArviZ:** Bayesian model diagnostics and visualization
-- ✅ **Data Visualization:** Matplotlib, Plotnine (ggplot2 equivalent) for publication-quality graphics
-- ✅ **Jupyter Notebooks:** Reproducible research and literate programming
+- **Python:** NumPy, Pandas, SciPy for data manipulation and analysis
+- **PyMC:** Advanced probabilistic programming and Bayesian modeling
+- **ArviZ:** Bayesian model diagnostics and visualization
+- **Data Visualization:** Matplotlib, Plotnine (ggplot2 equivalent) for publication-quality graphics
+- **Jupyter Notebooks:** Reproducible research and literate programming
 
 ### Business Acumen
-- ✅ **Problem Framing:** Translating anecdotal claims into testable hypotheses
-- ✅ **Cost-Benefit Analysis:** Evaluating ROI of experimental investigation
-- ✅ **Risk Assessment:** Quantifying uncertainty through probabilistic inference
-- ✅ **Communication:** Translating complex statistical findings into actionable recommendations
+- **Problem Framing:** Translating anecdotal claims into testable hypotheses
+- **Cost-Benefit Analysis:** Evaluating ROI of experimental investigation
+- **Risk Assessment:** Quantifying uncertainty through probabilistic inference
+- **Communication:** Translating complex statistical findings into actionable recommendations
 
 ---
 
@@ -138,48 +138,12 @@ jupyter notebook bread_analysis_pymc.ipynb
 
 ---
 
-## Why This Project Stands Out
-
-### 1. **Real-World Application**
-Unlike textbook exercises, this demonstrates **end-to-end problem solving**: identifying a claim, designing an experiment, collecting data, analyzing results, and making evidence-based recommendations.
-
-### 2. **Advanced Statistical Rigor**
-Most data science portfolios focus on machine learning. This showcases deep understanding of:
-- Causal inference through experimental design
-- Bayesian methods and uncertainty quantification
-- Hierarchical modeling for complex data structures
-
-### 3. **Domain Knowledge Integration**
-The project required understanding:
-- Biochemistry (yeast activity, gluten networks, pH effects)
-- Process engineering (controlling for temperature, mixing, proofing)
-- Experimental protocols (blocking, randomization, replication)
-
-### 4. **Skeptical, Scientific Mindset**
-Rather than accepting popular claims at face value, this project demonstrates **intellectual curiosity and critical thinking**—questioning assumptions and demanding empirical evidence.
-
----
-
-## Key Takeaways for Employers
-
-If you're looking for a data professional who can:
-- ✅ **Design rigorous experiments** to test business hypotheses
-- ✅ **Apply advanced statistical methods** (Bayesian inference, hierarchical modeling)
-- ✅ **Validate or debunk claims** with data-driven evidence
-- ✅ **Communicate complex findings** to non-technical stakeholders
-- ✅ **Make cost-effective, risk-aware decisions** based on probabilistic reasoning
-
-...then this project demonstrates exactly those capabilities in action.
-
----
-
 ## Contact & Connect
 
 Interested in discussing this project or exploring opportunities? Let's connect!
 
-- **GitHub:** [ritvikv03](https://github.com/ritvikv03)
-- **LinkedIn:** [Add your LinkedIn]
-- **Email:** [Add your email]
+- **LinkedIn:** [ritvikvasikarla](https://www.linkedin.com/in/ritvikvasikarla/)
+- **Email:** [ritvik.vasikarla@gmail.com](ritvik.vasikarla@gmail.com)
 
 ---
 
